@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Losowe Przekierowanie</title>
+    <script type="text/javascript">
+        
+        var sites = [
+            "https://forms.cloud.microsoft/e/2if384x305",
+            "https://forms.cloud.microsoft/e/Uv9XyixX5u",
+            "https://forms.cloud.microsoft/e/aAn6EiZ470"
+        ];
+
+        
+        var randomSite = sites[Math.floor(Math.random() * sites.length)];
+
+        
+        window.location.replace(randomSite);
+    </script>
+</head>
+<body>
+    <p>Trwa przekierowywanie...</p>
+</body>
+</html>
