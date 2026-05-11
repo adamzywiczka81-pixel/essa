@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Losowe Przekierowanie</title>
+</head>
+<body>
+    <p>Kliknij poniższy link, aby przejść do ankiety:</p>
+    
+    <!-- Link znajduje się w sekcji body -->
+    <a id="random-link" title="Skibidi ankieta">Skibidi ankieta</a>
+
+    <script type="text/javascript">
+        // Linki muszą być w tablicy (nawiasy kwadratowe)
+        const urls = [
+            "https://forms.cloud.microsoft/e/2if384x305",
+            "https://forms.cloud.microsoft/e/Uv9XyixX5u",
+            "https://forms.cloud.microsoft/e/aAn6EiZ470"
+        ];
+
+        // Losowanie linku
+        const randomUrl = urls[Math.floor(Math.random() * urls.length)];
+
+        // Przypisanie wylosowanego adresu do elementu
+        document.getElementById("random-link").href = randomUrl;
+    </script>
+</body>
+</html>
